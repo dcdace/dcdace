@@ -26,49 +26,49 @@
 
 ```text
 💬 Programming Languages: 
-Python                   8 hrs 50 mins       █████████████████░░░░░░░░   68.26 % 
-Other                    1 hr 55 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.90 % 
-MATLAB                   1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
-Text                     43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-JSON                     8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 % 
+Python                   4 hrs 31 mins       ██████████████░░░░░░░░░░░   55.29 % 
+Other                    1 hr 55 mins        ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
+MATLAB                   1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.99 % 
+Text                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
+Markdown                 6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 35 mins       ███████████░░░░░░░░░░░░░░   43.19 % 
-Copilot CLI              4 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   31.32 % 
-Copilot                  2 hrs 14 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.28 % 
-MATLABR2020b             1 hr 1 min          ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-github-copilot           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+VS Code                  3 hrs 19 mins       ██████████░░░░░░░░░░░░░░░   40.51 % 
+Copilot CLI              2 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   29.83 % 
+Copilot                  1 hr 22 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.82 % 
+MATLABR2020b             1 hr 1 min          ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+github-copilot           2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
 
 💻 Operating System: 
-Linux                    11 hrs 53 mins      ███████████████████████░░   91.85 % 
-Windows                  1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+Linux                    7 hrs 8 mins        ██████████████████████░░░   87.13 % 
+Windows                  1 hr 3 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 47 mins (67.85%)
+⏱ AI Coding Time: 5 hrs 27 mins (66.57%)
 
-✍️ 2,021 lines written by AI, 449 lines written by hand (81.82% AI-written)
+✍️ 867 lines written by AI, 363 lines written by hand (70.49% AI-written)
 
-🔤 14,542,949 Input Tokens, 523,787 Output Tokens
+🔤 8,530,748 Input Tokens, 280,037 Output Tokens
 
-💵 $53.72 Estimated AI Cost This Week
+💵 $40.77 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 46 AI Prompts
+🧠 6 AI Sessions, 30 AI Prompts
 
-Sonnet                   2,023 lines         ████████████████████████░   97.31 % 
-Vscode                   55 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
-GPT                      1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Sonnet                   968 lines           ████████████████████████░   94.53 % 
+Vscode                   55 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+GPT                      1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 81.82% of written lines came from AI
-📝 Concise Prompter — average 253 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 40.23% of changed lines were hand-edited
+🤖 AI-Driven — 70.49% of written lines came from AI
+📝 Concise Prompter — average 286 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 31.44% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 05:55:51 UTC
+ Last Updated on 25/12/2026 05:49:48 UTC
 <!--END_SECTION:waka-->
 
