@@ -26,46 +26,44 @@
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 23 mins       █████████████████░░░░░░░░   69.17 % 
-Other                    53 mins             █████░░░░░░░░░░░░░░░░░░░░   18.09 % 
-Text                     26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-Markdown                 6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.26 % 
-Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.83 % 
+Other                    53 mins             ████████████████████░░░░░   78.81 % 
+Text                     7 mins              ███░░░░░░░░░░░░░░░░░░░░░░   10.46 % 
+Python                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
+Bash                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+JSON                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 34 mins       █████████████░░░░░░░░░░░░   52.47 % 
-Copilot CLI              2 hrs 4 mins        ███████████░░░░░░░░░░░░░░   42.23 % 
-Copilot                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+VS Code                  36 mins             █████████████░░░░░░░░░░░░   53.43 % 
+Copilot CLI              25 mins             ██████████░░░░░░░░░░░░░░░   38.55 % 
+Copilot                  5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
 
 💻 Operating System: 
-Linux                    4 hrs 53 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 7 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 48 mins (78.01%)
+⏱ AI Coding Time: 46 mins (68.36%)
 
-✍️ 867 lines written by AI, 344 lines written by hand (71.59% AI-written)
+✍️ 0 lines written by AI, 344 lines written by hand (0.0% AI-written)
 
-🔤 5,917,095 Input Tokens, 178,468 Output Tokens
+🔤 805,104 Input Tokens, 27,819 Output Tokens
 
-💵 $35.59 Estimated AI Cost This Week
+💵 $2.75 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 26 AI Prompts
+🧠 1 AI Sessions, 9 AI Prompts
 
-Sonnet                   968 lines           ████████████████████████░   94.53 % 
-Vscode                   55 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-GPT                      1 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 71.59% of written lines came from AI
-📝 Concise Prompter — average 267 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 29.43% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 535 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 26/12/2026 05:43:01 UTC
+ Last Updated on 27/12/2026 05:33:11 UTC
 <!--END_SECTION:waka-->
 
